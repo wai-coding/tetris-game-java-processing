@@ -2,7 +2,7 @@
 
 ![Screenshot](./screenshots/screenshot.png)
 
-A desktop version of Tetris built with Processing (Java), focusing on core gameplay mechanics and clean grid-based logic.
+A desktop Tetris game built with Processing (Java), focused on implementing core gameplay mechanics such as movement, rotation, collision detection, and line clearing.
 
 ## Features
 - Classic Tetris gameplay
@@ -23,3 +23,8 @@ This project focuses on implementing the core mechanics of Tetris using Processi
 
 ## Author
 - Luís Castro
+
+## Web Version
+
+A web-based version of this project built with p5.js:
+https://github.com/wai-coding/tetris-game-p5-javascript
